@@ -1,1 +1,1 @@
-# CIS-7-Project
+UCR Medical Center Volunteers (CIS7 Case 2) A program that implements a greedy algorithm, probability, and loops to find a match for 100 volunteers according to their preferred country, medical field and language. Luke Sandoval 12/17
